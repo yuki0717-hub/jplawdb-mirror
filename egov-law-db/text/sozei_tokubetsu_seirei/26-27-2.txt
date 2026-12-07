@@ -1,15 +1,15 @@
 source: e-Gov法令検索
-source_url: https://laws.e-gov.go.jp/law/332CO0000000043?occasion_date=20261123
+source_url: https://laws.e-gov.go.jp/law/332CO0000000043?occasion_date=20261207
 law: 租税特別措置法施行令 (sozei_tokubetsu_seirei)
 law_num: 昭和三十二年政令第四十三号
 law_id: 332CO0000000043
-law_revision_id: 332CO0000000043_20261101_507CO0000000127
-as_of: 2026-11-23
+law_revision_id: 332CO0000000043_20261201_508CO0000000098
+as_of: 2026-12-07
 article: 26-27-2
 title: 第二十六条の二十七の二
 deleted: false
 
-[a26-27-2:caption] （令和七年分以後の各年分の基礎控除等の特例）
+[a26-27-2:caption] （令和八年分以後の各年分の基礎控除等の特例）
 [a26-27-2:title] 第二十六条の二十七の二
 [a26-27-2-p1:sentence] 法第四十一条の十六の二第三項に規定する政令で定める金額は、次の各号に掲げる場合の区分に応じ当該各号に定める金額とする。
 [a26-27-2-p1-i1:title] 一

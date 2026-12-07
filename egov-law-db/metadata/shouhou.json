@@ -4,13 +4,13 @@
   "law_type": "Act",
   "law_id": "132AC0000000048",
   "law_num": "明治三十二年法律第四十八号",
-  "law_revision_id": "132AC0000000048_20260624_508AC0000000046",
-  "updated": "2026-07-01T10:08:40+09:00",
-  "amendment_enforcement_date": "2026-06-24",
-  "as_of": "2026-11-23",
+  "law_revision_id": "132AC0000000048_20261202_508AC0000000090",
+  "updated": "2026-12-02T10:03:21+09:00",
+  "amendment_enforcement_date": "2026-12-02",
+  "as_of": "2026-12-07",
   "article_count": 264,
-  "supplementary_count": 66,
-  "xml_size": 554295,
-  "xml_sha256": "2afd4da758682f90d6fbefa57901f85bed91c5b6a08922a65dadb64e5c0fbeb1",
-  "source_url": "https://laws.e-gov.go.jp/law/132AC0000000048?occasion_date=20261123"
+  "supplementary_count": 67,
+  "xml_size": 555600,
+  "xml_sha256": "5f36437f414fd55e88981a7635fa96706350fa7ba0b35ced14776843b2f969e5",
+  "source_url": "https://laws.e-gov.go.jp/law/132AC0000000048?occasion_date=20261207"
 }

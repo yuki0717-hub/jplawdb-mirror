@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-23T12:54:34.169877+00:00",
+  "generated_at": "2026-12-07T13:36:32.804347+00:00",
   "api_base": "https://laws.e-gov.go.jp/api/2",
   "dates": [
     "2025-04-01",
@@ -685,32 +685,32 @@
       "law_id": "340AC0000000033",
       "law_num": "昭和四十年法律第三十三号",
       "revision_count": 84,
-      "json_sha256": "e9df9af791041be5b8fd1524dd2b63b4f2610f9e50f1a2313e739b1d760ec769",
-      "text_sha256": "dab70597228e010284b2b55709955be2d32d45106e010cfc8dff05c0a7415959"
+      "json_sha256": "53289d0aac8b75f3d6a415f3201b4c79e4bc74b0e192f8bf04471911c57859e1",
+      "text_sha256": "7f7e48b45df59cbfbf97a537419044ee6c1a92fb84806163cc4eb985679ae66f"
     },
     {
       "code": "shotokuzei_seirei",
       "law_id": "340CO0000000096",
       "law_num": "昭和四十年政令第九十六号",
       "revision_count": 63,
-      "json_sha256": "9c9293ef19fa92ac047ac9dbcfcfa9364b584c84f04022ea18c64dcea6026415",
-      "text_sha256": "1ff62cd27cb82075b2ebe7651415b80276e29bb94b00406b33e5be7913caeb14"
+      "json_sha256": "894acb5d235fce5a84a0a0a120dc68bcab0d651dc7c92cf0d328e708e337d66f",
+      "text_sha256": "f8465989c6a5831d1572943de91751fe785ca876cea769b71d5afff280140d32"
     },
     {
       "code": "sozei_tokubetsu",
       "law_id": "332AC0000000026",
       "law_num": "昭和三十二年法律第二十六号",
       "revision_count": 176,
-      "json_sha256": "ff113fa2feee5be733a8ba789bbd928c3dcc626adfb54781d4c4eb431309940d",
-      "text_sha256": "b15691d65ae71d292e1bc3c26b6526f21f493f5ece749cbea4c17a8045d5fefa"
+      "json_sha256": "f08fef5581a49974c61f1080d9808bb7a345e2f6e2c99078f52cb443f1f1e657",
+      "text_sha256": "5ac97a8709e91b0db71b6c53e8804475d744968a0dd116fd8b5d26aead91c031"
     },
     {
       "code": "sozei_tokubetsu_seirei",
       "law_id": "332CO0000000043",
       "law_num": "昭和三十二年政令第四十三号",
       "revision_count": 150,
-      "json_sha256": "ad9e2bb265494a41e9b6ee0716f8e734083bea519b5ecb212a18a35f9842283b",
-      "text_sha256": "a6e1de533f99ce2addcb932e5f79fc03d32cc8b30bd2c20cb0fbbfa17062627f"
+      "json_sha256": "16ba23ca18754dcb15646245a3c38b269f04323405f6717d7f664c774853e85b",
+      "text_sha256": "08ec348ebf486b209764be5cf7f5e29ccaf6528c98c972aba523d53d9aa77636"
     },
     {
       "code": "sozokuzei",

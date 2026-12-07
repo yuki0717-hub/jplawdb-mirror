@@ -39,7 +39,7 @@
         </TOCSection>
         <TOCSection Num="7_2">
           <SectionTitle>第七節の二　給与所得及び退職所得等の課税の特例</SectionTitle>
-          <ArticleRange>（第十九条の二―第十九条の四）</ArticleRange>
+          <ArticleRange>（第十九条の二―第十九条の四の二）</ArticleRange>
         </TOCSection>
         <TOCSection Num="7_3">
           <SectionTitle>第七節の三　山林所得の課税の特例</SectionTitle>
@@ -12052,7 +12052,7 @@
                     <Sentence Num="1" WritingMode="vertical">事業所得又は雑所得のいずれかを有する家内労働者等</Sentence>
                   </Column>
                   <Column Num="2">
-                    <Sentence Num="1" WritingMode="vertical">六十五万円（当該家内労働者等が給与所得を有する場合にあつては、六十五万円から所得税法第二十八条第二項に規定する給与所得控除額を控除した残額。次号において同じ。）</Sentence>
+                    <Sentence Num="1" WritingMode="vertical">六十九万円（当該家内労働者等が給与所得を有する場合にあつては、六十九万円から所得税法第二十八条第二項に規定する給与所得控除額を控除した残額。次号において同じ。）</Sentence>
                   </Column>
                 </ItemSentence>
               </Item>
@@ -12064,13 +12064,13 @@
                 <Subitem1 Num="1">
                   <Subitem1Title>イ</Subitem1Title>
                   <Subitem1Sentence>
-                    <Sentence Num="1" WritingMode="vertical">六十五万円のうち、所得税法第三十七条第一項及び第二編第二章第二節第四款第一目から第五目までの規定による事業所得の必要経費に相当する金額（雑所得に係る総収入金額（同法第三十五条第三項に規定する公的年金等に係るものを除く。）がロに掲げる金額に満たない場合には、当該満たない部分に相当する金額を加算した金額）に達するまでの部分に相当する金額</Sentence>
+                    <Sentence Num="1" WritingMode="vertical">六十九万円のうち、所得税法第三十七条第一項及び第二編第二章第二節第四款第一目から第五目までの規定による事業所得の必要経費に相当する金額（雑所得に係る総収入金額（同法第三十五条第三項に規定する公的年金等に係るものを除く。）がロに掲げる金額に満たない場合には、当該満たない部分に相当する金額を加算した金額）に達するまでの部分に相当する金額</Sentence>
                   </Subitem1Sentence>
                 </Subitem1>
                 <Subitem1 Num="2">
                   <Subitem1Title>ロ</Subitem1Title>
                   <Subitem1Sentence>
-                    <Sentence Num="1" WritingMode="vertical">六十五万円のうち、所得税法第三十七条第一項及び第二編第二章第二節第四款第一目から第五目までの規定による事業所得の必要経費に相当する金額に達するまでの部分以外の部分に相当する金額</Sentence>
+                    <Sentence Num="1" WritingMode="vertical">六十九万円のうち、所得税法第三十七条第一項及び第二編第二章第二節第四款第一目から第五目までの規定による事業所得の必要経費に相当する金額に達するまでの部分以外の部分に相当する金額</Sentence>
                   </Subitem1Sentence>
                 </Subitem1>
               </Item>
@@ -13754,6 +13754,22 @@
                   </Column>
                 </ItemSentence>
               </Item>
+            </Paragraph>
+          </Article>
+          <Article Num="19_4_2">
+            <ArticleCaption>（給与所得控除の最低控除額等の特例）</ArticleCaption>
+            <ArticleTitle>第十九条の四の二</ArticleTitle>
+            <Paragraph Num="1">
+              <ParagraphNum/>
+              <ParagraphSentence>
+                <Sentence Num="1" WritingMode="vertical">法第二十九条の四第二項の規定の適用がある場合における法第四十一条の三の十一第二項の規定の適用については、同条第四項第五号中「同条第四項の規定の適用がある場合には、同項に規定する給与所得控除後の給与等の金額に相当する金額」とあるのは、「第二十九条の四第二項の規定の適用がある場合には、同項の規定を適用した場合の同項に規定する給与所得の金額に相当する金額」とする。</Sentence>
+              </ParagraphSentence>
+            </Paragraph>
+            <Paragraph Num="2">
+              <ParagraphNum>２</ParagraphNum>
+              <ParagraphSentence>
+                <Sentence Num="1" WritingMode="vertical">前項に定めるもののほか、法第二十九条の四第一項又は第二項の規定の適用に関し必要な事項は、財務省令で定める。</Sentence>
+              </ParagraphSentence>
             </Paragraph>
           </Article>
         </Section>
@@ -15972,7 +15988,7 @@
             <Paragraph Num="11">
               <ParagraphNum>１１</ParagraphNum>
               <ParagraphSentence>
-                <Sentence Num="1" WritingMode="vertical">法第三十四条の二第二項第九号に規定する政令で定める景観整備機構は、公益社団法人又は公益財団法人であつて、その定款において、その法人が解散した場合にその残余財産が地方公共団体又は当該法人と類似の目的をもつ他の公益を目的とする事業を行う法人に帰属する旨の定めがあるものとする。</Sentence>
+                <Sentence Num="1" WritingMode="vertical">法第三十四条の二第二項第九号に規定する政令で定める景観整備推進法人は、公益社団法人又は公益財団法人であつて、その定款において、その法人が解散した場合にその残余財産が地方公共団体又は当該法人と類似の目的をもつ他の公益を目的とする事業を行う法人に帰属する旨の定めがあるものとする。</Sentence>
               </ParagraphSentence>
             </Paragraph>
             <Paragraph Num="12">
@@ -34168,7 +34184,7 @@
             </Paragraph>
           </Article>
           <Article Num="26_27_2">
-            <ArticleCaption>（令和七年分以後の各年分の基礎控除等の特例）</ArticleCaption>
+            <ArticleCaption>（令和八年分以後の各年分の基礎控除等の特例）</ArticleCaption>
             <ArticleTitle>第二十六条の二十七の二</ArticleTitle>
             <Paragraph Num="1">
               <ParagraphNum/>
@@ -47707,7 +47723,7 @@
             <Paragraph Num="12">
               <ParagraphNum>１２</ParagraphNum>
               <ParagraphSentence>
-                <Sentence Num="1" WritingMode="vertical">法第六十五条の四第一項第九号に規定する政令で定める景観整備機構は、公益社団法人又は公益財団法人であつて、その定款において、その法人が解散した場合にその残余財産が地方公共団体又は当該法人と類似の目的をもつ他の公益を目的とする事業を行う法人に帰属する旨の定めがあるものとする。</Sentence>
+                <Sentence Num="1" WritingMode="vertical">法第六十五条の四第一項第九号に規定する政令で定める景観整備推進法人は、公益社団法人又は公益財団法人であつて、その定款において、その法人が解散した場合にその残余財産が地方公共団体又は当該法人と類似の目的をもつ他の公益を目的とする事業を行う法人に帰属する旨の定めがあるものとする。</Sentence>
               </ParagraphSentence>
             </Paragraph>
             <Paragraph Num="13">

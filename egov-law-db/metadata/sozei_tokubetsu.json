@@ -4,13 +4,13 @@
   "law_type": "Act",
   "law_id": "332AC0000000026",
   "law_num": "昭和三十二年法律第二十六号",
-  "law_revision_id": "332AC0000000026_20261101_507AC0000000013",
-  "updated": "2026-11-01T00:15:19+09:00",
-  "amendment_enforcement_date": "2026-11-01",
-  "as_of": "2026-11-23",
-  "article_count": 496,
+  "law_revision_id": "332AC0000000026_20261201_508AC0000000012",
+  "updated": "2026-12-01T09:49:03+09:00",
+  "amendment_enforcement_date": "2026-12-01",
+  "as_of": "2026-12-07",
+  "article_count": 497,
   "supplementary_count": 490,
-  "xml_size": 14463703,
-  "xml_sha256": "6fd93b3081141852519d049e3ae1df1b83523fb93d8e10bb1b1348952c3a7ce9",
-  "source_url": "https://laws.e-gov.go.jp/law/332AC0000000026?occasion_date=20261123"
+  "xml_size": 14474807,
+  "xml_sha256": "bf2aec03af0a4418e6ffc40899d896e1ecaf31b0a272a0c33f7968fa8b462366",
+  "source_url": "https://laws.e-gov.go.jp/law/332AC0000000026?occasion_date=20261207"
 }

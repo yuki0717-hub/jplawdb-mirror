@@ -4,13 +4,13 @@
   "law_type": "Act",
   "law_id": "340AC0000000033",
   "law_num": "昭和四十年法律第三十三号",
-  "law_revision_id": "340AC0000000033_20261001_507AC0000000070",
-  "updated": "2026-10-01T03:03:11+09:00",
-  "amendment_enforcement_date": "2026-10-01",
-  "as_of": "2026-11-23",
+  "law_revision_id": "340AC0000000033_20261201_508AC0000000012",
+  "updated": "2026-12-01T00:28:20+09:00",
+  "amendment_enforcement_date": "2026-12-01",
+  "as_of": "2026-12-07",
   "article_count": 302,
   "supplementary_count": 353,
-  "xml_size": 16442862,
-  "xml_sha256": "95327793eada405ad0f2fed9a9e58f3d5c9db53303b0673ae456904576b1ded7",
-  "source_url": "https://laws.e-gov.go.jp/law/340AC0000000033?occasion_date=20261123"
+  "xml_size": 16437209,
+  "xml_sha256": "d681e31665b64c09e9705e051000bfa8e14449cd89e59bc0ca9bcd3272bf295f",
+  "source_url": "https://laws.e-gov.go.jp/law/340AC0000000033?occasion_date=20261207"
 }

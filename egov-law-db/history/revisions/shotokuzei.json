@@ -247,7 +247,7 @@
       "law_title_kana": "しょとくぜいほう",
       "abbrev": null,
       "category": "国税",
-      "updated": "2026-09-08T13:08:34+09:00",
+      "updated": "2026-12-01T00:28:20+09:00",
       "amendment_promulgate_date": "2026-03-31",
       "amendment_enforcement_date": "2026-12-01",
       "amendment_enforcement_comment": null,
@@ -261,7 +261,7 @@
       "repeal_date": null,
       "remain_in_force": false,
       "mission": "New",
-      "current_revision_status": "UnEnforced"
+      "current_revision_status": "CurrentEnforced"
     },
     {
       "law_revision_id": "340AC0000000033_20261001_507AC0000000070",
@@ -270,7 +270,7 @@
       "law_title_kana": "しょとくぜいほう",
       "abbrev": null,
       "category": "国税",
-      "updated": "2026-10-01T03:03:11+09:00",
+      "updated": "2026-12-01T00:28:20+09:00",
       "amendment_promulgate_date": "2025-06-18",
       "amendment_enforcement_date": "2026-10-01",
       "amendment_enforcement_comment": null,
@@ -284,7 +284,7 @@
       "repeal_date": null,
       "remain_in_force": false,
       "mission": "New",
-      "current_revision_status": "CurrentEnforced"
+      "current_revision_status": "PreviousEnforced"
     },
     {
       "law_revision_id": "340AC0000000033_20261001_507AC0000000013",

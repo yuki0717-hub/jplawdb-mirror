@@ -2576,7 +2576,7 @@
                 <Subitem1 Num="9">
                   <Subitem1Title>リ</Subitem1Title>
                   <Subitem1Sentence>
-                    <Sentence Num="1" WritingMode="vertical">広域的運営推進機関が電気事業法（昭和三十九年法律第百七十号）第二十八条の四十第一項第五号の三（業務）に掲げる業務として行う金銭貸付業</Sentence>
+                    <Sentence Num="1" WritingMode="vertical">広域的運営推進機関が電気事業法（昭和三十九年法律第百七十号）第二十八条の四十第一項第五号の三、第九号及び第十号（業務）に掲げる業務として行う金銭貸付業</Sentence>
                   </Subitem1Sentence>
                 </Subitem1>
               </Item>
@@ -13694,7 +13694,13 @@
                     <Item Num="2">
                       <ItemTitle>二</ItemTitle>
                       <ItemSentence>
-                        <Sentence Num="1" WritingMode="vertical">法令の規定による整理手続によらない負債の整理に関する計画の決定又は契約の締結で、第三者が関与する協議によるものとして財務省令で定めるものがあつたこと（法第五十七条第十一項第二号ハに掲げるものに該当する事実を除く。）</Sentence>
+                        <Sentence Num="1" WritingMode="vertical">法第五十七条第十一項第二号の内国法人の債務について、円滑な事業再生を図るための事業者の金融機関等に対する債務の調整の手続等に関する法律（令和七年法律第六十七号）第二十八条第一項（権利変更決議の効力）又は第二十九条（議決権者の全ての同意を得た場合における権利変更決議の効力）の規定により同法第三条第一項（指定確認調査機関の確認）に規定する権利変更決議の効力が生じたこと（法第五十七条第十一項第二号ハに掲げるものに該当する事実を除く。）。</Sentence>
+                      </ItemSentence>
+                    </Item>
+                    <Item Num="3">
+                      <ItemTitle>三</ItemTitle>
+                      <ItemSentence>
+                        <Sentence Num="1" WritingMode="vertical">法令の規定による整理手続によらない負債の整理に関する計画の決定又は契約の締結で、第三者が関与する協議によるものとして財務省令で定めるものがあつたこと（法第五十七条第十一項第二号ハに掲げるものに該当する事実を除く。）。</Sentence>
                       </ItemSentence>
                     </Item>
                   </Paragraph>
@@ -32605,7 +32611,7 @@
               <Item Num="1">
                 <ItemTitle>一</ItemTitle>
                 <ItemSentence>
-                  <Sentence Num="1" WritingMode="vertical">特別清算開始の決定があつたこと。</Sentence>
+                  <Sentence Num="1" WritingMode="vertical">特別清算開始の命令があつたこと。</Sentence>
                 </ItemSentence>
               </Item>
               <Item Num="2">
@@ -32617,7 +32623,13 @@
               <Item Num="3">
                 <ItemTitle>三</ItemTitle>
                 <ItemSentence>
-                  <Sentence Num="1" WritingMode="vertical">法令の規定による整理手続によらない負債の整理に関する計画の決定又は契約の締結で、第三者が関与する協議によるものとして財務省令で定めるものがあつたこと（前号に掲げるものを除く。）。</Sentence>
+                  <Sentence Num="1" WritingMode="vertical">法第百三十五条第四項の適用法人の債務について、円滑な事業再生を図るための事業者の金融機関等に対する債務の調整の手続等に関する法律第二十八条第一項（権利変更決議の効力）又は第二十九条（議決権者の全ての同意を得た場合における権利変更決議の効力）の規定により同法第三条第一項（指定確認調査機関の確認）に規定する権利変更決議の効力が生じたこと（前号に掲げるものを除く。）。</Sentence>
+                </ItemSentence>
+              </Item>
+              <Item Num="4">
+                <ItemTitle>四</ItemTitle>
+                <ItemSentence>
+                  <Sentence Num="1" WritingMode="vertical">法令の規定による整理手続によらない負債の整理に関する計画の決定又は契約の締結で、第三者が関与する協議によるものとして財務省令で定めるものがあつたこと（第二号に掲げるものを除く。）。</Sentence>
                 </ItemSentence>
               </Item>
             </Paragraph>
@@ -58639,6 +58651,15 @@
           </ParagraphSentence>
         </Paragraph>
       </Article>
+    </SupplProvision>
+    <SupplProvision AmendLawNum="令和八年一一月二七日政令第三六三号">
+      <SupplProvisionLabel>附　則</SupplProvisionLabel>
+      <Paragraph Num="1">
+        <ParagraphNum/>
+        <ParagraphSentence>
+          <Sentence Num="1" WritingMode="vertical">この政令は、電気事業法の一部を改正する法律の施行の日（令和八年十二月二日）から施行する。</Sentence>
+        </ParagraphSentence>
+      </Paragraph>
     </SupplProvision>
   </LawBody>
 </Law>

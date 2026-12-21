@@ -4,13 +4,13 @@
   "law_type": "Act",
   "law_id": "363AC0000000108",
   "law_num": "昭和六十三年法律第百八号",
-  "law_revision_id": "363AC0000000108_20261101_507AC0000000013",
-  "updated": "2026-11-01T00:29:07+09:00",
-  "amendment_enforcement_date": "2026-11-01",
-  "as_of": "2026-12-07",
+  "law_revision_id": "363AC0000000108_20261218_508AC0000000102",
+  "updated": "2026-12-18T09:49:41+09:00",
+  "amendment_enforcement_date": "2026-12-18",
+  "as_of": "2026-12-21",
   "article_count": 85,
-  "supplementary_count": 168,
-  "xml_size": 1296308,
-  "xml_sha256": "ab3d0799f1292a197e56527d7c70e161d05b813e9dfe1330ab433daf85f42289",
-  "source_url": "https://laws.e-gov.go.jp/law/363AC0000000108?occasion_date=20261207"
+  "supplementary_count": 169,
+  "xml_size": 1297667,
+  "xml_sha256": "ab92dd6822f751957303952c79c8619a2f323d6a07fbb5682114ba7a687920f8",
+  "source_url": "https://laws.e-gov.go.jp/law/363AC0000000108?occasion_date=20261221"
 }

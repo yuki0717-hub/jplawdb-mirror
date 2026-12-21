@@ -1,9 +1,9 @@
 # e-Gov法令API Version 2 直接同期データ
 
-- as_of: 2026-12-07
+- as_of: 2026-12-21
 - laws: 24
 - main_articles: 6071
-- supplementary_provisions: 4131
+- supplementary_provisions: 4133
 - canonical article: text/{law_code}/{article}.txt
 - supplementary provisions: supplementary/{law_code}.txt
 - historical snapshots: history/index.html

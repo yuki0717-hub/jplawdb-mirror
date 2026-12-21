@@ -1,10 +1,10 @@
 source: e-Gov法令検索
-source_url: https://laws.e-gov.go.jp/law/340CO0000000097?occasion_date=20261207
+source_url: https://laws.e-gov.go.jp/law/340CO0000000097?occasion_date=20261221
 law: 法人税法施行令 (hojinzei_seirei)
 law_num: 昭和四十年政令第九十七号
 law_id: 340CO0000000097
-law_revision_id: 340CO0000000097_20261001_507CO0000000121
-as_of: 2026-12-07
+law_revision_id: 340CO0000000097_20261211_508CO0000000094
+as_of: 2026-12-21
 article: 5
 title: 第五条
 deleted: false
@@ -57,7 +57,7 @@ deleted: false
 [a5-p1-i3-s1-8:title] チ
 [a5-p1-i3-s1-8:sentence] 日本私立学校振興・共済事業団が日本私立学校振興・共済事業団法（平成九年法律第四十八号）第二十三条第一項第二号（業務）に掲げる業務として行う金銭貸付業
 [a5-p1-i3-s1-9:title] リ
-[a5-p1-i3-s1-9:sentence] 広域的運営推進機関が電気事業法（昭和三十九年法律第百七十号）第二十八条の四十第一項第五号の三（業務）に掲げる業務として行う金銭貸付業
+[a5-p1-i3-s1-9:sentence] 広域的運営推進機関が電気事業法（昭和三十九年法律第百七十号）第二十八条の四十第一項第五号の三、第九号及び第十号（業務）に掲げる業務として行う金銭貸付業
 [a5-p1-i4:title] 四
 [a5-p1-i4:sentence] 物品貸付業（動植物その他通常物品といわないものの貸付業を含む。）のうち次に掲げるもの以外のもの
 [a5-p1-i4-s1-1:title] イ

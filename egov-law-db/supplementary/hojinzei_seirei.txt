@@ -1,11 +1,11 @@
 source: e-Gov法令検索
-source_url: https://laws.e-gov.go.jp/law/340CO0000000097?occasion_date=20261207
+source_url: https://laws.e-gov.go.jp/law/340CO0000000097?occasion_date=20261221
 law: 法人税法施行令 (hojinzei_seirei)
 law_num: 昭和四十年政令第九十七号
 law_id: 340CO0000000097
-law_revision_id: 340CO0000000097_20261001_507CO0000000121
-as_of: 2026-12-07
-supplementary_count: 324
+law_revision_id: 340CO0000000097_20261211_508CO0000000094
+as_of: 2026-12-21
+supplementary_count: 325
 ---
 [supplementary:001]
 label: 附 則
@@ -8554,3 +8554,11 @@ extract: true
 [suppl324-a10:caption] （法人税法施行令及び法人税法施行令等の一部を改正する政令の一部を改正する政令の一部改正に伴う経過措置）
 [suppl324-a10:title] 第十条
 [suppl324-a10-p1:sentence] 第二条の規定による改正後の法人税法施行令及び法人税法施行令等の一部を改正する政令の一部を改正する政令（令和七年政令第百二十一号）附則第七条第七項の規定は、法人の施行日以後に開始する事業年度の償却限度額の計算について適用する。
+
+[supplementary:325]
+label: 附 則
+amendment_law_num: 令和八年一一月二七日政令第三六三号
+extract: 
+
+[suppl325:label] 附 則
+[suppl325-p1:sentence] この政令は、電気事業法の一部を改正する法律の施行の日（令和八年十二月二日）から施行する。

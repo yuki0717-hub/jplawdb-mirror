@@ -3,8 +3,8 @@ source_url: https://www.nta.go.jp/taxes/shiraberu/taxanswer/hojin/5211.htm
 final_url: https://www.nta.go.jp/taxes/shiraberu/taxanswer/hojin/5211.htm
 code: executive_compensation_taxanswer
 title: No.5211 役員に対する給与（平成29年4月1日以後支給決議分）｜国税庁
-fetched_at: 2026-12-07T13:36:33.881622+00:00
-last_modified: Wed, 07 Oct 2026 05:00:13 GMT
+fetched_at: 2026-12-21T10:42:42.603280+00:00
+last_modified: Sat, 12 Dec 2026 04:57:45 GMT
 legal_as_of: 2026-04-01
 declared_charset: utf-8
 source_sha256: 8f5678dd4329869c5b0e127a790d5087068b885c9f97b85bc030cbd2c6f724b3

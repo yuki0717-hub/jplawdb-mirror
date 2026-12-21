@@ -3,8 +3,8 @@ source_url: https://www.nta.go.jp/law/jimu-unei/hojin/010601/03.htm
 final_url: https://www.nta.go.jp/law/jimu-unei/hojin/010601/03.htm
 code: transfer_pricing_methods
 title: 第4章 独立企業間価格の算定等における留意点｜国税庁
-fetched_at: 2026-12-07T13:36:34.377725+00:00
-last_modified: Thu, 18 Jan 2024 09:36:48 GMT
+fetched_at: 2026-12-21T10:42:42.754744+00:00
+last_modified: Sat, 12 Dec 2026 06:55:23 GMT
 legal_as_of: 
 declared_charset: shift_jis
 source_sha256: 0ca464119cf1cd286698e7e242f722d34d195674de10339d52ba6ad283671dc1

@@ -4,9 +4,9 @@
   "expected_title": "事前確定届出給与に関する届出",
   "source_url": "https://www.nta.go.jp/taxes/tetsuzuki/shinsei/annai/hojin/annai/5104.htm",
   "final_url": "https://www.nta.go.jp/taxes/tetsuzuki/shinsei/annai/hojin/annai/5104.htm",
-  "fetched_at": "2026-12-07T13:36:33.803538+00:00",
-  "last_modified": "Wed, 28 Oct 2026 01:00:57 GMT",
-  "etag": "\"343e-65edc188a2e48\"",
+  "fetched_at": "2026-12-21T10:42:42.017141+00:00",
+  "last_modified": "Sat, 12 Dec 2026 04:54:37 GMT",
+  "etag": "\"343e-662689b08b198\"",
   "declared_charset": "shift_jis",
   "decoded_charset": "cp932",
   "legal_as_of": null,
@@ -14,7 +14,7 @@
   "source_size": 13374,
   "source_sha256": "af265cbf9a6794d887d2990e6b0f81f3baa38c9e88344654b39466032a0d3ef9",
   "text_path": "text/executive_compensation_filing.txt",
-  "text_sha256": "e60f62c3ea42307043eb590023f0c601bf8a6dedf56300c2aaef6440036a7b2f",
+  "text_sha256": "5fbaaf78d002ce3357b282aa5e2de7674c98a07a15e1866af41d3f927c511189",
   "raw_path": "raw/executive_compensation_filing.html.txt",
   "raw_sha256": "b4f09b062f30af3f201abad3c1a66aeb70283f80520cdf2acb1ed9c4ecf0f2a5"
 }

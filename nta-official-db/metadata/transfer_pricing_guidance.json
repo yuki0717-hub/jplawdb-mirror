@@ -4,9 +4,9 @@
   "expected_title": "移転価格事務運営要領の制定について",
   "source_url": "https://www.nta.go.jp/law/jimu-unei/hojin/010601/00.htm",
   "final_url": "https://www.nta.go.jp/law/jimu-unei/hojin/010601/00.htm",
-  "fetched_at": "2026-12-07T13:36:34.189861+00:00",
-  "last_modified": "Fri, 27 Mar 2026 04:27:07 GMT",
-  "etag": "\"2ab7-64df9e9efd3a0\"",
+  "fetched_at": "2026-12-21T10:42:42.734636+00:00",
+  "last_modified": "Sat, 12 Dec 2026 06:55:23 GMT",
+  "etag": "\"2ab7-6626a4af42a78\"",
   "declared_charset": "shift_jis",
   "decoded_charset": "cp932",
   "legal_as_of": null,
@@ -14,7 +14,7 @@
   "source_size": 10935,
   "source_sha256": "0270515b253334db53ff8827d34b6e8ea77823111205eb880c1f71c7a70b9145",
   "text_path": "text/transfer_pricing_guidance.txt",
-  "text_sha256": "64ee47820316c8686ba506626dc39860fc8116735ee451682b7bcb0a71221594",
+  "text_sha256": "6b11d19f39d9208de80b9392c430e63e79b81b85556bf094917cbe3803065731",
   "raw_path": "raw/transfer_pricing_guidance.html.txt",
   "raw_sha256": "856a3fbacf1b398ca21f98e381adf59e8cc59f0df30a57c402a1fd0e9c605af5"
 }

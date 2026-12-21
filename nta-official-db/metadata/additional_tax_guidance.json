@@ -4,9 +4,9 @@
   "expected_title": "法人税の過少申告加算税及び無申告加算税の取扱いについて",
   "source_url": "https://www.nta.go.jp/law/jimu-unei/hojin/100703_01/00.htm",
   "final_url": "https://www.nta.go.jp/law/jimu-unei/hojin/100703_01/00.htm",
-  "fetched_at": "2026-12-07T13:36:33.782548+00:00",
-  "last_modified": "Thu, 18 Jan 2024 09:36:45 GMT",
-  "etag": "\"5f3b-60f351a1b1228\"",
+  "fetched_at": "2026-12-21T10:42:42.111609+00:00",
+  "last_modified": "Sat, 12 Dec 2026 06:55:20 GMT",
+  "etag": "\"5f3b-6626a4ac7ee40\"",
   "declared_charset": "shift_jis",
   "decoded_charset": "cp932",
   "legal_as_of": null,
@@ -14,7 +14,7 @@
   "source_size": 24379,
   "source_sha256": "825585ecf717bda86ff03598021d37dd5b566105779e5c7e8410427d202f5312",
   "text_path": "text/additional_tax_guidance.txt",
-  "text_sha256": "e10260c69f5778cc957f0b53c19fb7aa165f7fa29db2ce714c30cd2fec7c0e84",
+  "text_sha256": "65b59124cb725fef685e6b7b2d8a069fd173de4f05767ac5e3e9a02e6be94b12",
   "raw_path": "raw/additional_tax_guidance.html.txt",
   "raw_sha256": "46ff1ce49b8f745857b3964232a57af77373a468933b64b931143f03086135d4"
 }

@@ -4,13 +4,13 @@
   "law_type": "MinisterialOrdinance",
   "law_id": "340M50000040012",
   "law_num": "昭和四十年大蔵省令第十二号",
-  "law_revision_id": "340M50000040012_20261001_505M60000040013",
-  "updated": "2026-10-01T03:13:52+09:00",
-  "amendment_enforcement_date": "2026-10-01",
-  "as_of": "2026-12-07",
+  "law_revision_id": "340M50000040012_20261211_508M60000040018",
+  "updated": "2026-12-11T00:07:21+09:00",
+  "amendment_enforcement_date": "2026-12-11",
+  "as_of": "2026-12-21",
   "article_count": 295,
   "supplementary_count": 218,
-  "xml_size": 2969546,
-  "xml_sha256": "8e7e98aa497e276acde595044aa5ab5d541385175a5370bb7c037468ca3f2993",
-  "source_url": "https://laws.e-gov.go.jp/law/340M50000040012?occasion_date=20261207"
+  "xml_size": 2970614,
+  "xml_sha256": "9b3d8074535be6cefbbad8f0d7d15bb0166451ade1ef085bd71976f67f8eb5c0",
+  "source_url": "https://laws.e-gov.go.jp/law/340M50000040012?occasion_date=20261221"
 }

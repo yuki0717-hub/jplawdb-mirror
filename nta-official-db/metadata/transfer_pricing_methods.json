@@ -4,9 +4,9 @@
   "expected_title": "第4章　独立企業間価格の算定等における留意点",
   "source_url": "https://www.nta.go.jp/law/jimu-unei/hojin/010601/03.htm",
   "final_url": "https://www.nta.go.jp/law/jimu-unei/hojin/010601/03.htm",
-  "fetched_at": "2026-12-07T13:36:34.377725+00:00",
-  "last_modified": "Thu, 18 Jan 2024 09:36:48 GMT",
-  "etag": "\"580f-60f351a455a60\"",
+  "fetched_at": "2026-12-21T10:42:42.754744+00:00",
+  "last_modified": "Sat, 12 Dec 2026 06:55:23 GMT",
+  "etag": "\"580f-6626a4af278e0\"",
   "declared_charset": "shift_jis",
   "decoded_charset": "cp932",
   "legal_as_of": null,
@@ -14,7 +14,7 @@
   "source_size": 22543,
   "source_sha256": "0ca464119cf1cd286698e7e242f722d34d195674de10339d52ba6ad283671dc1",
   "text_path": "text/transfer_pricing_methods.txt",
-  "text_sha256": "fa4250819b78e3a17a3df01fdbfb04541c1c24832bf33ce77b467c582387ecca",
+  "text_sha256": "16d72f2cd26379c9d44726126af942ae0ddd5c45fdd987d19e0b3236364725da",
   "raw_path": "raw/transfer_pricing_methods.html.txt",
   "raw_sha256": "bccd973b4335d159efcb7352fe3d99ec7dfad0f03e74816c84fa73c5532a6d54"
 }
